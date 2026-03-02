@@ -59,3 +59,43 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Para rodar o projeto siga os seguintes passos:
+
+1:
+    Clonar o repositório:
+        git clone https://github.com/seu-usuario/seu-projeto.git
+
+2 :
+    Instalar dependências do PHP:
+        composer install
+
+3:
+    Configurar o ambiente:
+        cp .env.example .env
+
+4:
+    Gerar a chave da aplicação:
+        php artisan key:generate
+
+5:
+    Configurar o Banco de Dados:
+        Abra o novo arquivo .env e coloque o nome do seu banco, usuário e senha.
+
+6:
+    Rodar as migrações (criar as tabelas):
+        php artisan migrate
